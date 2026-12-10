@@ -4,17 +4,17 @@
         "oldLabel":  "0.4.0",
         "newLabel":  "0.5.5",
         "path":  "versions/v0.2.0-0.4.0-to-0.5.5/",
-        "date":  "2026-12-10 17:53",
+        "date":  "2026-12-10 18:04",
         "note":  "Example: diff across a major content update.",
-        "summary":  "nodes=4926 hidden=226 edges=5182 newLinks=235 new=225 changed=264 removed=21"
+        "summary":  "nodes=4892 hidden=260 renamedOnly=6 edges=5150 newLinks=235 new=191 changed=252 removed=21"
     },
     {
         "version":  "v0.1.0",
         "oldLabel":  "0.5.2",
         "newLabel":  "0.5.5",
         "path":  "versions/v0.1.0-0.5.2-to-0.5.5/",
-        "date":  "2026-12-10 17:52",
+        "date":  "2026-12-10 18:03",
         "note":  "Example: small patch-to-patch diff.",
-        "summary":  "nodes=4926 hidden=226 edges=5182 newLinks=2 new=2 changed=8 removed=0"
+        "summary":  "nodes=4892 hidden=260 renamedOnly=5 edges=5150 newLinks=2 new=2 changed=2 removed=0"
     }
 ]
