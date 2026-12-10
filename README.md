@@ -13,7 +13,7 @@ Each comparison is a separate version under `versions/` (tagged `vX.Y.Z`):
 
 | Version | Comparison |
 |---|---|
-| v0.1.0 | 0.5.5 vs 0.5.2 (example) |
-| v0.2.0 | 0.5.5 vs 0.4.0 (example) |
+| [v0.1.0](versions/v0.1.0-0.5.2-to-0.5.5/) | 0.5.5 vs 0.5.2 (example) |
+| [v0.2.0](versions/v0.2.0-0.4.0-to-0.5.5/) | 0.5.5 vs 0.4.0 (example) |
 
 Data: official passive tree export by Grinding Gear Games (github.com/grindinggear/poe2-skilltree-export). Fan-made, not affiliated with GGG.
