@@ -1,5 +1,14 @@
 [
     {
+        "version":  "v1.0.0",
+        "oldLabel":  "0.5.5",
+        "newLabel":  "1.0.0-preview",
+        "path":  "versions/v1.0.0-0.5.5-to-1.0.0-preview/",
+        "date":  "2026-12-11 01:20",
+        "note":  "Tree 1.0.0-preview compared with 0.5.5.",
+        "summary":  "nodes=5399 hidden=193 renamedOnly=24 edges=5651 newLinks=858 new=550 changed=790 removed=127"
+    },
+    {
         "version":  "v0.2.0",
         "oldLabel":  "0.4.0",
         "newLabel":  "0.5.5",

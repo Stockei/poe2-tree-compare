@@ -15,5 +15,6 @@ Each comparison is a separate version under `versions/` (tagged `vX.Y.Z`):
 |---|---|
 | [v0.1.0](versions/v0.1.0-0.5.2-to-0.5.5/) | 0.5.5 vs 0.5.2 (example) |
 | [v0.2.0](versions/v0.2.0-0.4.0-to-0.5.5/) | 0.5.5 vs 0.4.0 (example) |
+| [v1.0.0](versions/v1.0.0-0.5.5-to-1.0.0-preview/) | 1.0.0-preview vs 0.5.5 |
 
 Data: official passive tree export by Grinding Gear Games (github.com/grindinggear/poe2-skilltree-export). Fan-made, not affiliated with GGG.
