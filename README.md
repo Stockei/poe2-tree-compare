@@ -4,6 +4,8 @@ Interactive view of the Path of Exile 2 passive tree that highlights what change
 
 **Open it:** https://stockei.github.io/poe2-tree-compare/
 
+**Planner:** https://stockei.github.io/poe2-tree-compare/planner/ - click nodes to allocate the shortest path, see summed stats and point counts, share the build as a link.
+
 - Green ring: new node
 - Amber ring: changed node (hover shows the old stats)
 - Orange line: new link
