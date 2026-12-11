@@ -53,6 +53,7 @@
     document.querySelectorAll('.pane').forEach(function (p) { p.classList.toggle('on', p.id === 'pane-' + tab); });
     if (tab === 'planner') {
       if (!frame.getAttribute('src')) frame.setAttribute('src', 'planner/?v=' + frame.dataset.v + (build ? '#' + build : ''));
+      try { frame.contentWindow.save(); } catch (e) {}
       if (!location.hash.startsWith('#planner')) history.replaceState(null, '', '#planner');
     } else history.replaceState(null, '', location.pathname);
   }
