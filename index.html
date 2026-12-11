@@ -44,7 +44,7 @@
 <p style="margin-top:28px;font-size:12px">Data: official passive tree export by Grinding Gear Games (github.com/grindinggear/poe2-skilltree-export). Fan-made, not affiliated with GGG.</p>
 </main>
 </div>
-<div class="pane" id="pane-planner"><iframe id="plannerFrame" title="Passive tree planner"></iframe></div>
+<div class="pane" id="pane-planner"><iframe id="plannerFrame" title="Passive tree planner" data-v="8526be69"></iframe></div>
 <script>
 (function () {
   var frame = document.getElementById('plannerFrame');
@@ -52,7 +52,7 @@
     document.querySelectorAll('#tabs button').forEach(function (b) { b.classList.toggle('on', b.dataset.tab === tab); });
     document.querySelectorAll('.pane').forEach(function (p) { p.classList.toggle('on', p.id === 'pane-' + tab); });
     if (tab === 'planner') {
-      if (!frame.getAttribute('src')) frame.setAttribute('src', 'planner/' + (build ? '#' + build : ''));
+      if (!frame.getAttribute('src')) frame.setAttribute('src', 'planner/?v=' + frame.dataset.v + (build ? '#' + build : ''));
       if (!location.hash.startsWith('#planner')) history.replaceState(null, '', '#planner');
     } else history.replaceState(null, '', location.pathname);
   }
